@@ -1,0 +1,47 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <AssemblyName>SoundScreenScheduler-Setup</AssemblyName>
+    <RootNamespace>SoundScreenScheduler.Setup</RootNamespace>
+    <AssemblyTitle>定时静音 · 熄屏助手 安装程序</AssemblyTitle>
+    <Product>定时静音 · 熄屏助手</Product>
+    <Company>SoundScreenScheduler</Company>
+    <Version>1.0.0</Version>
+    <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <FileVersion>1.0.0.0</FileVersion>
+    <ApplicationIcon>..\..\res\app.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <Optimize>true</Optimize>
+    <DebugType>none</DebugType>
+    <Deterministic>true</Deterministic>
+    <LangVersion>7.3</LangVersion>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="Microsoft.CSharp" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Page Include="..\App\Themes\Styles.xaml">
+      <Link>Themes\Styles.xaml</Link>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="..\..\res\icon-256.png">
+      <LogicalName>SSS.Setup.icon.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\..\dist\SoundScreenScheduler.exe">
+      <LogicalName>SSS.Setup.App.exe</LogicalName>
+    </EmbeddedResource>
+  </ItemGroup>
+
+</Project>
